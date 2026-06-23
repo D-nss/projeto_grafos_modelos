@@ -1,0 +1,5 @@
+modelo,R2,RMSE
+GNN Etapa 9a (SAGEConv),0.357,0.804
+GAT Etapa 12b (4 heads + prior),0.5949,0.6379
+Etapa14 GAT (pré-calibração),0.6455,0.5967
+Etapa14 GAT (pós-calibração),0.6432,0.5987

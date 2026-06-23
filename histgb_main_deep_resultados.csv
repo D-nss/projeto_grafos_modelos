@@ -1,0 +1,5 @@
+modelo,R2,RMSE,data_leak
+HGB_main (com leak),0.5945,0.6383,Sim
+HGB_main (sem leak),0.46,0.7365,Não
+HGB_deep (com leak),0.5909,0.6411,Sim
+HGB_deep (sem leak),0.4612,0.7357,Não

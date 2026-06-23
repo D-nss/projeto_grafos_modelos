@@ -1,0 +1,2 @@
+modelo,R2,RMSE,data_leak
+Ridge (sem LOO),0.273,0.8546,Não

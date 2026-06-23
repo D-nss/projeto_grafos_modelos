@@ -1,0 +1,3 @@
+modelo,R2,RMSE,data_leak
+Ensemble HGB (com leak),0.8898,0.3327,Sim
+Ensemble HGB (sem leak),0.2675,0.8578,Não

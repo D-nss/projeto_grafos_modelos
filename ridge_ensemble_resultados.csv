@@ -1,0 +1,3 @@
+modelo,R2,RMSE,data_leak
+Ridge LOO (com leak),0.4827,0.7209,Sim
+Ridge LOO (sem leak),0.4724,0.728,Nao
